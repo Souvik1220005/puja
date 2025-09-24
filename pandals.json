@@ -1,0 +1,305 @@
+[
+  {
+    "id": 1, "name": "Sreebhumi Sporting Club", "region": "Dumdum & Salt Lake", "tags": ["Must Visit", "Theme", "Spectacle"], "description": "Famous for grand themes replicating world-famous structures. Expect massive crowds.", "lat": 22.607, "lng": 88.41
+  },
+  {
+    "id": 2, "name": "Bagbazar Sarbojanin", "region": "North Kolkata", "tags": ["Heritage", "Must Visit", "Traditional"], "description": "One of the oldest pujas, preserving tradition with a classic idol and rituals.", "lat": 22.6033, "lng": 88.366
+  },
+  {
+    "id": 3, "name": "College Square", "region": "Central Kolkata", "tags": ["Must Visit", "Scenery", "Lighting"], "description": "Renowned for its stunning lighting and reflections in the adjacent swimming pool.", "lat": 22.567, "lng": 88.36
+  },
+  {
+    "id": 4, "name": "Suruchi Sangha", "region": "South Kolkata", "tags": ["Award-Winning", "Theme", "Artistic"], "description": "Known for artistic themes, often representing a different state of India each year.", "lat": 22.502, "lng": 88.332
+  },
+  {
+    "id": 5, "name": "Shobhabazar Rajbari", "region": "North Kolkata", "tags": ["Bonedi Bari", "Heritage", "Royal"], "description": "Experience Puja in the courtyard of an old royal palace. One of the city's most iconic heritage pujas.", "lat": 22.593, "lng": 88.363
+  },
+  {
+    "id": 6, "name": "Santosh Mitra Square", "region": "Central Kolkata", "tags": ["Theme", "Must Visit", "Grandeur"], "description": "Known for its spectacular and often controversial themes that draw huge crowds.", "lat": 22.565, "lng": 88.358
+  },
+  {
+    "id": 7, "name": "Ekdalia Evergreen Club", "region": "South Kolkata", "tags": ["Award-Winning", "Must Visit", "Traditional"], "description": "Famous for its beautiful, traditional idol and stunning replicas of temples from across India.", "lat": 22.511, "lng": 88.366
+  },
+  {
+    "id": 8, "name": "Mohammad Ali Park", "region": "Central Kolkata", "tags": ["Theme", "Popular"], "description": "A popular puja in central Kolkata, known for creating magnificent structures within the park.", "lat": 22.579, "lng": 88.36
+  },
+  {
+    "id": 9, "name": "Dum Dum Park Tarun Sangha", "region": "Dumdum & Salt Lake", "tags": ["Award-Winning", "Theme", "Intricate"], "description": "A consistent award-winner, this club is famous for its intricate and thought-provoking themes.", "lat": 22.61, "lng": 88.414
+  },
+  {
+    "id": 10, "name": "Tridhara Sammilani", "region": "South Kolkata", "tags": ["Award-Winning", "Theme", "Innovative"], "description": "One of the titans of South Kolkata, always presenting innovative and artistic themes.", "lat": 22.515, "lng": 88.358
+  },
+  {
+    "id": 11, "name": "Ahiritola Sarbojanin Durgotsav", "region": "North Kolkata", "tags": ["Heritage", "Traditional"], "description": "Another iconic traditional puja of North Kolkata, with a rich history and beautiful idol.", "lat": 22.595, "lng": 88.36
+  },
+  {
+    "id": 12, "name": "Chetla Agrani Club", "region": "Behala & South West", "tags": ["Must Visit", "Theme", "Grand"], "description": "A crowd-puller in South Kolkata, famous for its unique and grand themes.", "lat": 22.509, "lng": 88.33
+  },
+  {
+    "id": 13, "name": "Naktala Udayan Sangha", "region": "South Kolkata", "tags": ["Award-Winning", "Theme", "Creative"], "description": "A very popular puja that consistently wins awards for its creative and detailed themes.", "lat": 22.474, "lng": 88.37
+  },
+  {
+    "id": 14, "name": "Badamtala Ashar Sangha", "region": "South Kolkata", "tags": ["Award-Winning", "Artistic", "Conceptual"], "description": "One of the '5 Big Pujas' of South Kolkata, known for its highly artistic and conceptual themes.", "lat": 22.508, "lng": 88.345
+  },
+  {
+    "id": 15, "name": "Kumartuli Park Sarbojanin", "region": "North Kolkata", "tags": ["Heritage", "Artistic"], "description": "Located in the potters' colony, this puja often has a theme related to its artistic heritage.", "lat": 22.6, "lng": 88.3614
+  },
+  {
+    "id": 16, "name": "Jodhpur Park Saradiya Utsab", "region": "South Kolkata", "tags": ["Theme", "Popular"], "description": "A major attraction in South Kolkata, known for its grand scale and thematic brilliance.", "lat": 22.502, "lng": 88.368
+  },
+  {
+    "id": 17, "name": "Ballygunge Cultural Association", "region": "South Kolkata", "tags": ["Traditional", "Cultural"], "description": "Focuses on traditional aspects of Durga Puja with a very divine and peaceful ambiance.", "lat": 22.519, "lng": 88.367
+  },
+  {
+    "id": 18, "name": "Maniktala Chaltabagan Lohapatty", "region": "North Kolkata", "tags": ["Award-Winning", "Theme"], "description": "A consistent award winner famous for its brilliant themes and masterful execution.", "lat": 22.589, "lng": 88.375
+  },
+  {
+    "id": 19, "name": "FD Block Sarbojanin, Salt Lake", "region": "Dumdum & Salt Lake", "tags": ["Theme", "Popular"], "description": "One of the most popular and largest pujas in the Salt Lake area, known for grand themes.", "lat": 22.585, "lng": 88.411
+  },
+  {
+    "id": 20, "name": "Bosepukur Sitala Mandir", "region": "South Kolkata", "tags": ["Award-Winning", "Theme", "Innovative"], "description": "Famous for using unconventional materials and presenting thought-provoking themes.", "lat": 22.507, "lng": 88.38
+  },
+  {
+    "id": 21, "name": "Hindustan Park Sarbojonin", "region": "South Kolkata", "tags": ["Theme", "Artistic"], "description": "A prominent puja in South Kolkata that emphasizes artistic installations and themes.", "lat": 22.518, "lng": 88.364
+  },
+  {
+    "id": 22, "name": "Simla Byayam Samity", "region": "North Kolkata", "tags": ["Heritage", "Traditional"], "description": "One of the oldest pujas in Kolkata, it maintains a classic and traditional appeal.", "lat": 22.586, "lng": 88.365
+  },
+  {
+    "id": 23, "name": "Nalin Sarkar Street Sarbojanin", "region": "North Kolkata", "tags": ["Theme", "Artistic"], "description": "Known for its unique themes and artistic presentation of the goddess.", "lat": 22.59, "lng": 88.37
+  },
+  {
+    "id": 24, "name": "Maddox Square", "region": "South Kolkata", "tags": ["Popular", "Youthful", "Hangout"], "description": "Less about the theme, more about the festive atmosphere. A favourite hangout spot for the youth.", "lat": 22.525, "lng": 88.358
+  },
+  {
+    "id": 25, "name": "Deshapriya Park", "region": "South Kolkata", "tags": ["Spectacle", "Grandeur"], "description": "Famous for creating larger-than-life themes and spectacles that draw massive crowds.", "lat": 22.515, "lng": 88.356
+  },
+  {
+    "id": 26, "name": "Telengabagan Sarbojanin", "region": "North Kolkata", "tags": ["Theme", "Artistic"], "description": "Known for its beautiful idols and artistic pandal decorations.", "lat": 22.597, "lng": 88.38
+  },
+  {
+    "id": 27, "name": "Behala Club Sarbojanin", "region": "Behala & South West", "tags": ["Theme", "Popular"], "description": "One of the major crowd-pullers in the Behala region.", "lat": 22.501, "lng": 88.318
+  },
+  {
+    "id": 28, "name": "Barisha Club", "region": "Behala & South West", "tags": ["Theme", "Award-Winning", "Social Message"], "description": "Often presents strong social messages through its powerful and evocative themes.", "lat": 22.485, "lng": 88.31
+  },
+  {
+    "id": 29, "name": "Aurobindo Sarani Sarbojanin", "region": "North Kolkata", "tags": ["Theme"], "description": "A notable puja on the busy Aurobindo Sarani in North Kolkata.", "lat": 22.593, "lng": 88.373
+  },
+  {
+    "id": 30, "name": "Singhi Park Sarbojanin", "region": "South Kolkata", "tags": ["Traditional", "Popular"], "description": "Maintains a traditional 'sabeki' idol and pandal style, attracting lots of visitors.", "lat": 22.513, "lng": 88.363
+  },
+  {
+    "id": 31, "name": "Mudiali Club", "region": "South Kolkata", "tags": ["Traditional", "Award-Winning"], "description": "A long-standing puja known for its traditional approach and beautiful ambiance.", "lat": 22.508, "lng": 88.347
+  },
+  {
+    "id": 32, "name": " Shib Mandir Sarbojanin", "region": "South Kolkata", "tags": ["Theme", "Artistic"], "description": "Another one of the '5 Big Pujas' of South Kolkata, known for its artistic flair.", "lat": 22.507, "lng": 88.346
+  },
+  {
+    "id": 33, "name": "Thakurpukur SB Park", "region": "Behala & South West", "tags": ["Theme", "Award-Winning"], "description": "A major puja on the southern outskirts, famous for winning multiple awards.", "lat": 22.46, "lng": 88.31
+  },
+  {
+    "id": 34, "name": "Kashi Bose Lane Durga Puja", "region": "North Kolkata", "tags": ["Theme", "Creative"], "description": "A creative powerhouse in North Kolkata, often surprising visitors with its themes.", "lat": 22.59, "lng": 88.371
+  },
+  {
+    "id": 35, "name": "Dum Dum Park Yubak Brinda", "region": "Dumdum & Salt Lake", "tags": ["Theme"], "description": "Part of the cluster of famous pujas in Dum Dum Park, known for unique themes.", "lat": 22.611, "lng": 88.415
+  },
+  {
+    "id": 36, "name": "Tala Prattoy", "region": "North Kolkata", "tags": ["Theme", "Innovative", "Award-Winning"], "description": "Known for its groundbreaking and often abstract themes using eco-friendly materials.", "lat": 22.61, "lng": 88.37
+  },
+  {
+    "id": 37, "name": "Hatibagan Sarbojanin", "region": "North Kolkata", "tags": ["Popular", "Crowded"], "description": "Located in a busy market area, this puja is a major attraction in North Kolkata.", "lat": 22.589, "lng": 88.368
+  },
+  {
+    "id": 38, "name": "Chorbagan Sarbojonin", "region": "North Kolkata", "tags": ["Heritage", "Traditional"], "description": "One of the older pujas in the city, located in the lanes of North Kolkata.", "lat": 22.583, "lng": 88.361
+  },
+  {
+    "id": 39, "name": "Rajdanga Naba Uday Sangha", "region": "South Kolkata", "tags": ["Theme", "Popular"], "description": "A prominent puja in the Kasba/Rajdanga area, known for its creative pandals.", "lat": 22.507, "lng": 88.39
+  },
+  {
+    "id": 40, "name": "41 Pally Club", "region": "South Kolkata", "tags": ["Theme"], "description": "A well-known puja in the Haridevpur area of South Kolkata.", "lat": 22.47, "lng": 88.34
+  },
+  {
+    "id": 41, "name": "66 Pally", "region": "South Kolkata", "tags": ["Theme", "Artistic"], "description": "A famous puja near Rashbehari that is known for its artistic and cultural themes.", "lat": 22.51, "lng": 88.35
+  },
+  {
+    "id": 42, "name": "Hindustan Club", "region": "South Kolkata", "tags": ["Theme"], "description": "Located in the Gariahat area, it's a popular stop for pandal hoppers.", "lat": 22.516, "lng": 88.365
+  },
+  {
+    "id": 43, "name": "Sovabazar Beniatola", "region": "North Kolkata", "tags": ["Traditional"], "description": "A traditional puja that holds the old charm of North Kolkata's festivities.", "lat": 22.595, "lng": 88.364
+  },
+  {
+    "id": 44, "name": "Jagat Mukherjee Park", "region": "North Kolkata", "tags": ["Theme"], "description": "A notable puja located near the Sovabazar area.", "lat": 22.594, "lng": 88.366
+  },
+  {
+    "id": 45, "name": "Lala Bagan Sarbojanin (Lohapatty)", "region": "North Kolkata", "tags": ["Theme"], "description": "Part of the Maniktala cluster, this puja is known for its unique themes.", "lat": 22.59, "lng": 88.376
+  },
+  {
+    "id": 46, "name": "Sikdar Bagan Sadharan Durgotsav", "region": "North Kolkata", "tags": ["Traditional"], "description": "A well-known traditional puja in the heart of North Kolkata.", "lat": 22.588, "lng": 88.369
+  },
+  {
+    "id": 47, "name": "Pathuriaghata Pancher Pally", "region": "North Kolkata", "tags": ["Theme", "Artistic"], "description": "A creative puja located in the historic Pathuriaghata area.", "lat": 22.587, "lng": 88.36
+  },
+  {
+    "id": 48, "name": "BJ Block, Salt Lake", "region": "Dumdum & Salt Lake", "tags": ["Theme"], "description": "A popular block puja in Salt Lake that attracts large crowds.", "lat": 22.58, "lng": 88.41
+  },
+  {
+    "id": 49, "name": "AE Block (Part 1), Salt Lake", "region": "Dumdum & Salt Lake", "tags": ["Theme"], "description": "Another well-known puja in Salt Lake with creative themes.", "lat": 22.583, "lng": 88.405
+  },
+  {
+    "id": 50, "name": "Nabamilan, Behala", "region": "Behala & South West", "tags": ["Theme"], "description": "A prominent puja in the Behala area with a history of good themes.", "lat": 22.495, "lng": 88.315
+  },
+  {
+    "id": 51, "name": "Olabibitala Sarbojanin, Howrah", "region": "Howrah", "tags": ["Theme", "Popular"], "description": "One of the most famous pujas on the other side of the river in Howrah.", "lat": 22.58, "lng": 88.33
+  },
+  {
+    "id": 52, "name": "Latubabu-Chhatubabu Bazar", "region": "North Kolkata", "tags": ["Bonedi Bari", "Heritage"], "description": "A historic Bonedi Bari puja that maintains age-old traditions.", "lat": 22.585, "lng": 88.363
+  },
+  {
+    "id": 53, "name": "Beliaghata 33 Pally", "region": "East Kolkata", "tags": ["Theme"], "description": "A well-known puja in the Beliaghata area.", "lat": 22.565, "lng": 88.39
+  },
+  {
+    "id": 54, "name": "Salkia Alapani, Howrah", "region": "Howrah", "tags": ["Theme"], "description": "A major crowd-puller in the Salkia area of Howrah.", "lat": 22.605, "lng": 88.35
+  },
+  {
+    "id": 55, "name": "Babubagan Sarbojanin", "region": "South Kolkata", "tags": ["Theme", "Award-Winning"], "description": "A consistent award-winner located in the Dhakuria area, famous for its detailed themes.", "lat": 22.505, "lng": 88.37
+  },
+  {
+    "id": 56, "name": "Abasar Sarbojanin, Bhowanipore", "region": "South Kolkata", "tags": ["Traditional"], "description": "A charming and traditional puja in the lanes of Bhowanipore.", "lat": 22.528, "lng": 88.35
+  },
+  {
+    "id": 57, "name": "25 Pally, Khidderpore", "region": "Behala & South West", "tags": ["Theme"], "description": "A famous puja in the Khidderpore area known for its unique concepts.", "lat": 22.53, "lng": 88.32
+  },
+  {
+    "id": 58, "name": "Selimpur Pally", "region": "South Kolkata", "tags": ["Theme", "Artistic"], "description": "A creative puja located in the Selimpur and Dhakuria area.", "lat": 22.504, "lng": 88.368
+  },
+  {
+    "id": 59, "name": "Vivekananda Sporting Club, Behala", "region": "Behala & South West", "tags": ["Theme"], "description": "A popular puja in Behala that presents new themes every year.", "lat": 22.49, "lng": 88.318
+  },
+  {
+    "id": 60, "name": "AK Block, Salt Lake", "region": "Dumdum & Salt Lake", "tags": ["Theme"], "description": "A significant puja in the Salt Lake township.", "lat": 22.59, "lng": 88.415
+  },
+  {
+    "id": 61, "name": "Dum Dum Park Bharat Chakra", "region": "Dumdum & Salt Lake", "tags": ["Theme", "Award-Winning"], "description": "Another gem in the Dum Dum Park area, known for its award-winning themes.", "lat": 22.612, "lng": 88.416
+  },
+  {
+    "id": 62, "name": "Karbagan Sarbojanin", "region": "North Kolkata", "tags": ["Theme"], "description": "A notable puja in the Shyambazar-Hatibagan area.", "lat": 22.592, "lng": 88.368
+  },
+  {
+    "id": 63, "name": "Lake Gardens Peoples Association", "region": "South Kolkata", "tags": ["Theme"], "description": "A well-known puja in the Lake Gardens area of South Kolkata.", "lat": 22.495, "lng": 88.355
+  },
+  {
+    "id": 64, "name": "Parnasree Pally", "region": "Behala & South West", "tags": ["Theme"], "description": "A major puja located in the Parnasree Pally area of Behala.", "lat": 22.49, "lng": 88.305
+  },
+  {
+    "id": 65, "name": "Haridevpur Adarsha Samity", "region": "Behala & South West", "tags": ["Theme"], "description": "A popular puja located in Haridevpur, often with unique themes.", "lat": 22.465, "lng": 88.335
+  },
+  {
+    "id": 66, "name": "Jorasanko Dawn family", "region": "North Kolkata", "tags": ["Bonedi Bari", "Heritage"], "description": "The historic puja of the Dawn family in Jorasanko, North Kolkata.", "lat": 22.583, "lng": 88.36
+  },
+  {
+    "id": 67, "name": "Thanthania Dutta Bari", "region": "North Kolkata", "tags": ["Bonedi Bari", "Heritage"], "description": "A traditional Bonedi Bari puja in the Thanthania area.", "lat": 22.578, "lng": 88.364
+  },
+  {
+    "id": 68, "name": "Chandra Chatterjee's Family Puja", "region": "North Kolkata", "tags": ["Bonedi Bari", "Heritage"], "description": "A notable Bonedi Bari puja in the heart of North Kolkata.", "lat": 22.59, "lng": 88.363
+  },
+  {
+    "id": 69, "name": "Girish Bhawan", "region": "North Kolkata", "tags": ["Bonedi Bari", "Heritage"], "description": "The family puja at the ancestral house of Girish Chandra Ghosh.", "lat": 22.591, "lng": 88.367
+  },
+  {
+    "id": 70, "name": "Laha Bari", "region": "North Kolkata", "tags": ["Bonedi Bari", "Heritage"], "description": "A famous Bonedi Bari puja known for its traditional rituals.", "lat": 22.576, "lng": 88.363
+  },
+  {
+    "id": 71, "name": "Mallick Bari Puja (Bhowanipore)", "region": "South Kolkata", "tags": ["Bonedi Bari", "Heritage"], "description": "The ancestral puja of the Mallick family, including actress Ranjit Mallick.", "lat": 22.53, "lng": 88.348
+  },
+  {
+    "id": 72, "name": "Rani Rashmoni Bari Puja", "region": "North Kolkata", "tags": ["Bonedi Bari", "Heritage"], "description": "The historic family puja at the residence of Rani Rashmoni.", "lat": 22.54, "lng": 88.345
+  },
+  {
+    "id": 73, "name": "Sabarna Roy Choudhury Family Puja", "region": "Behala & South West", "tags": ["Bonedi Bari", "Heritage"], "description": "Considered the oldest Durga Puja in Kolkata, started in 1610.", "lat": 22.48, "lng": 88.31
+  },
+  {
+    "id": 74, "name": "Jhamapukur Chandra Bari", "region": "North Kolkata", "tags": ["Bonedi Bari", "Heritage"], "description": "A traditional family puja in the lanes of North Kolkata.", "lat": 22.577, "lng": 88.365
+  },
+  {
+    "id": 75, "name": "Hatibagan Nabin Sangha", "region": "North Kolkata", "tags": ["Theme"], "description": "A well-known puja in the bustling Hatibagan area.", "lat": 22.59, "lng": 88.369
+  },
+  {
+    "id": 76, "name": "Sree Colony Sarbojanin, Ashoknagar", "region": "Outskirts", "tags": ["Theme", "Popular"], "description": "A famous puja in the suburban town of Ashoknagar.", "lat": 22.84, "lng": 88.63
+  },
+  {
+    "id": 77, "name": "Netaji Colony (Low land)", "region": "Dumdum & Salt Lake", "tags": ["Theme"], "description": "A popular puja in the Baranagar area.", "lat": 22.63, "lng": 88.38
+  },
+  {
+    "id": 78, "name": "Kalighat Milan Sangha", "region": "South Kolkata", "tags": ["Traditional"], "description": "A traditional puja located near the famous Kalighat temple.", "lat": 22.52, "lng": 88.34
+  },
+  {
+    "id": 79, "name": "Ajeya Sanghati", "region": "South Kolkata", "tags": ["Theme", "Award-Winning"], "description": "A prominent award-winning puja in the Haridevpur area.", "lat": 22.47, "lng": 88.33
+  },
+  {
+    "id": 80, "name": "Samaj Sebi Sangha", "region": "South Kolkata", "tags": ["Theme", "Social Message"], "description": "Known for its themes that often carry a deep social message.", "lat": 22.515, "lng": 88.36
+  },
+  {
+    "id": 81, "name": "Vivekananda Park Athletic Club", "region": "South Kolkata", "tags": ["Theme"], "description": "A popular puja located in the Haridevpur area.", "lat": 22.475, "lng": 88.335
+  },
+  {
+    "id": 82, "name": "Behala Friends Club", "region": "Behala & South West", "tags": ["Theme"], "description": "A well-known club in Behala presenting creative themes.", "lat": 22.50, "lng": 88.32
+  },
+  {
+    "id": 83, "name": "Sodepur Nabodoy Sangha", "region": "Outskirts", "tags": ["Theme"], "description": "A famous puja in the northern suburb of Sodepur.", "lat": 22.7, "lng": 88.4
+  },
+  {
+    "id": 84, "name": "Nabin Pally, Hatibagan", "region": "North Kolkata", "tags": ["Theme"], "description": "A popular puja in the Hatibagan area known for its unique themes.", "lat": 22.591, "lng": 88.369
+  },
+  {
+    "id": 85, "name": "Kalakar Street Sarbojanin", "region": "Central Kolkata", "tags": ["Traditional"], "description": "A traditional puja in the Burrabazar area.", "lat": 22.58, "lng": 88.355
+  },
+  {
+    "id": 86, "name": "Sealdah Athletic Club", "region": "Central Kolkata", "tags": ["Theme"], "description": "A prominent puja located near the busy Sealdah station.", "lat": 22.565, "lng": 88.365
+  },
+  {
+    "id": 87, "name": "Tangra Gholpara", "region": "East Kolkata", "tags": ["Theme"], "description": "A famous puja in the Tangra (Chinatown) area of Kolkata.", "lat": 22.55, "lng": 88.38
+  },
+  {
+    "id": 88, "name": "Kankurgachi Mitali Sangha", "region": "East Kolkata", "tags": ["Theme"], "description": "A major puja in the Kankurgachi area, known for its beautiful pandals.", "lat": 22.585, "lng": 88.39
+  },
+  {
+    "id": 89, "name": "Ultadanga Sangrami", "region": "East Kolkata", "tags": ["Theme"], "description": "A well-known puja in the Ultadanga area.", "lat": 22.595, "lng": 88.395
+  },
+  {
+    "id": 90, "name": "Garfa Sarbojanin Durgotsab", "region": "South Kolkata", "tags": ["Theme"], "description": "A popular puja in the Garfa area.", "lat": 22.49, "lng": 88.38
+  },
+  {
+    "id": 91, "name": "Kasba Rathtala Sarbojanin", "region": "South Kolkata", "tags": ["Theme"], "description": "A notable puja in the Kasba area.", "lat": 22.51, "lng": 88.385
+  },
+  {
+    "id": 92, "name": "Beliaghata Sandhani Club", "region": "East Kolkata", "tags": ["Theme"], "description": "A creative puja in Beliaghata.", "lat": 22.57, "lng": 88.395
+  },
+  {
+    "id": 93, "name": "Trikon Park Sarbojanin", "region": "South Kolkata", "tags": ["Theme"], "description": "A small but artistic puja near the Gariahat area.", "lat": 22.517, "lng": 88.362
+  },
+  {
+    "id": 94, "name": "Entally Udayan Sangha", "region": "Central Kolkata", "tags": ["Theme"], "description": "A well-known puja in the Entally area.", "lat": 22.55, "lng": 88.37
+  },
+  {
+    "id": 95, "name": "Kamarhati Pragami", "region": "Outskirts", "tags": ["Theme"], "description": "A major puja in the northern suburb of Kamarhati.", "lat": 22.67, "lng": 88.375
+  },
+  {
+    "id": 96, "name": "Baranagar Nabin Sangha", "region": "Outskirts", "tags": ["Theme"], "description": "A popular puja in Baranagar.", "lat": 22.64, "lng": 88.37
+  },
+  {
+    "id": 97, "name": "Belgharia Sadharon Durgotsab", "region": "Outskirts", "tags": ["Theme"], "description": "A famous puja in the Belgharia area.", "lat": 22.65, "lng": 88.4
+  },
+  {
+    "id": 98, "name": "Joka Purbapara Sarbojanin", "region": "Behala & South West", "tags": ["Theme"], "description": "A prominent puja in the Joka area.", "lat": 22.46, "lng": 88.29
+  },
+  {
+    "id": 99, "name": "New Alipore Surjya Sangha", "region": "Behala & South West", "tags": ["Theme"], "description": "A well-known puja in the upscale New Alipore area.", "lat": 22.5, "lng": 88.335
+  },
+  {
+    "id": 100, "name": "Dakshinapan Sarbojanin", "region": "South Kolkata", "tags": ["Theme", "Cultural"], "description": "Located near the Dakshinapan shopping complex, this puja has a cultural focus.", "lat": 22.505, "lng": 88.365
+  },
+  {
+    "id": 101, "name": "Taltala Sarbojanin", "region": "Central Kolkata", "tags": ["Traditional"], "description": "A traditional puja located in the Taltala area of central Kolkata.", "lat": 22.558, "lng": 88.357
+  }
+]

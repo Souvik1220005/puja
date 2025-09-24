@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>দুর্গা দর্শনী | The Complete Pujo App</title>
+    <link rel="icon" href="icon.png" type="image/x-icon">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#B91C1C">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Atma:wght@600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet-routing-machine@latest/dist/leaflet-routing-machine.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+<body>
+
+    <div id="splash-screen">
+        <img src="icon.png" alt="Durga Darshani Logo">
+    </div>
+
+    <div id="app-container">
+        <main class="content">
+            <div id="directoryTab" class="tab-content active">
+                <div class="directory-container">
+                    <aside class="sidebar">
+                        <div class="sidebar-header">
+                            <div class="header-content"><h1>দুর্গা দর্শনী</h1></div>
+                        </div>
+                        <div class="search-filter-box">
+                            <input type="text" id="searchInput" placeholder="Search for a pandal...">
+                            <div class="filters">
+                                <select id="regionFilter"></select>
+                                <select id="tagFilter"></select>
+                            </div>
+                        </div>
+                        <div id="pandalList" class="pandal-list-container"></div>
+                    </aside>
+                    <div class="map-view">
+                        <div id="map"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="itineraryTab" class="tab-content">
+                <div class="page-container">
+                    <div class="page-header">
+                        <h2><i class="fa-solid fa-calendar-days"></i> My Day-wise Pujo Plan</h2>
+                        <div class="itinerary-actions">
+                             <button id="sharePlanBtn"><i class="fa-solid fa-share-nodes"></i> Share Plan</button>
+                             <button id="showRouteModalBtn"><i class="fa-solid fa-map-location-dot"></i> View Route Map</button>
+                        </div>
+                    </div>
+                    <div class="itinerary-planner">
+                        <div class="day-tabs">
+                            <button class="day-tab active" data-day="Chaturthi">Chaturthi</button>
+                            <button class="day-tab" data-day="Panchami">Panchami</button>
+                            <button class="day-tab" data-day="Shashthi">Shashthi</button>
+                            <button class="day-tab" data-day="Saptami">Saptami</button>
+                            <button class="day-tab" data-day="Ashtami">Ashtami</button>
+                            <button class="day-tab" data-day="Navami">Navami</button>
+                            <button class="day-tab" data-day="Dashami">Dashami</button>
+                        </div>
+                        <div id="day-plan-content" class="day-plan-content"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="bestPlanTab" class="tab-content">
+                 <div class="page-container">
+                    <h2><i class="fa-solid fa-wand-magic-sparkles"></i> Curated Pujo Plans</h2>
+                    <div id="bestPlanContainer">
+                        </div>
+                </div>
+            </div>
+
+            <div id="essentialsTab" class="tab-content">
+                 <div class="page-container">
+                    <h2><i class="fa-solid fa-star-of-life"></i> Essentials & Safety</h2>
+                    <div class="essentials-grid">
+                        <div class="essential-card interactive" data-search="atm near me">
+                            <h3><i class="fa-solid fa-building-columns"></i> Nearest ATMs <i class="fa-solid fa-map-location-dot essential-map-icon"></i></h3>
+                            <p>Find cash machines near your location.</p>
+                        </div>
+                        <div class="essential-card interactive" data-search="hospital near me">
+                            <h3><i class="fa-solid fa-hospital"></i> Nearest Hospitals <i class="fa-solid fa-map-location-dot essential-map-icon"></i></h3>
+                            <p>Locate hospitals and clinics for medical needs.</p>
+                        </div>
+                         <div class="essential-card interactive" data-search="public toilet near me">
+                            <h3><i class="fa-solid fa-restroom"></i> Nearest Washrooms <i class="fa-solid fa-map-location-dot essential-map-icon"></i></h3>
+                            <p>Find public restrooms available nearby.</p>
+                        </div>
+                        <div class="essential-card">
+                            <h3><i class="fa-solid fa-user-shield"></i> Emergency Contacts</h3>
+                            <ul>
+                                <li>Kolkata Police: <strong>100</strong></li>
+                                <li>Ambulance: <strong>102</strong></li>
+                                <li>Fire Brigade: <strong>101</strong></li>
+                                <li>Women's Helpline: <strong>1091</strong></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <nav class="bottom-nav">
+            <button class="nav-btn active" data-tab="directoryTab"><i class="fa-solid fa-torii-gate"></i><span>Pandals</span></button>
+            <button class="nav-btn" data-tab="itineraryTab"><i class="fa-solid fa-route"></i><span>Itinerary (<span id="planCount">0</span>)</span></button>
+            <button class="nav-btn" data-tab="bestPlanTab"><i class="fa-solid fa-award"></i><span>Best Plan</span></button>
+            <button class="nav-btn" data-tab="essentialsTab"><i class="fa-solid fa-briefcase-medical"></i><span>Essentials</span></button>
+        </nav>
+    </div>
+
+    <div id="mapModal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="modal-close-btn">×</span>
+            <h3>Your Optimized Route</h3>
+            <div id="routeMapContainer"></div>
+            <a id="googleMapsLink" href="#" target="_blank" class="google-maps-btn">
+                <i class="fa-brands fa-google"></i> Open in Google Maps for Live Traffic
+            </a>
+        </div>
+    </div>
+    <div id="pandalDetailModal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="modal-close-btn">×</span>
+            <div id="pandalDetailContent"></div>
+        </div>
+    </div>
+
+    <div id="shareCard" class="share-card-template">
+        <div class="share-card-header">
+            <h2 id="shareCardHeading">My Pujo Plan</h2>
+            <p>দুর্গা দর্শনী</p>
+        </div>
+        <div id="shareCardList" class="share-card-list"></div>
+        <div class="share-card-footer">
+            <p>Plan created with the Durga Darshani App</p>
+        </div>
+    </div>
+
+    <div id="install-modal" class="modal-overlay">
+        <div class="modal-content install-content">
+            <span class="modal-close-btn">×</span>
+            <img src="icon.png" alt="Durga Darshani Logo" class="install-logo">
+            <h3>Install Durga Darshani</h3>
+            <p>Get the full Pujo experience! Install this app on your device for quick access, even offline.</p>
+            <button id="install-btn" class="install-btn">Install App</button>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/leaflet-routing-machine@latest/dist/leaflet-routing-machine.js"></script>
+    <script src="script.js" defer></script>
+</body>
+</html>
